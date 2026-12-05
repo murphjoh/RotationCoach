@@ -1,32 +1,26 @@
 # Rotation Coach
 
-Rotation Coach is an iPhone app for intramural basketball teams. Set up a roster, choose your starting five, and see who comes in and goes out on the next shift. Playing-time totals show how many completed shifts each player has played.
-
-## Run the app
-
-Open `RotationCoach.xcodeproj` in Xcode, choose an iPhone simulator, and press Run. Choose **Set Up Game**, enter five to ten players, and star five starters. Tap **Save Lineup** to use that lineup again, then tap **Start**.
-
-During a game, **Next Shift** rotates the bench in. **Undo Shift** reverses the last shift, and **Finish Game** shows everyone’s totals.
-
-## Technologies used
-
-- **SwiftUI** for the roster editor, scoreboard, and playing-time progress bars.
-- **SwiftData** for the saved lineup and current game on the device.
-- **Swift arrays and the remainder operator** for rotating the five players on court.
+I play intramural basketball at BC, and I wanted an easier way to keep track of subs. Rotation Coach lets you set your starting five, see who should come in next, and keep track of how many shifts each player has played.
 
 ## Screenshots
 
-| Starting lineup | Live substitutions | Shift totals |
-| :---: | :---: | :---: |
-| <img src="Showcase/roster.png" alt="Roster editor with five starred starters" width="220"> | <img src="Showcase/live-game.png" alt="Live scoreboard showing who subs in and out" width="220"> | <img src="Showcase/summary.png" alt="Final shift totals for each player" width="220"> |
+<img src="Showcase/roster.png" alt="Setting the starting lineup with numbered players" width="215"> <img src="Showcase/live-game.png" alt="Live game showing the next substitutions" width="215"> <img src="Showcase/summary.png" alt="Completed shifts for each player" width="215">
 
 ## Demo
 
-![Rotation Coach demo thumbnail](Showcase/demo-thumbnail.jpg)
+<img src="Showcase/demo-thumbnail.jpg" alt="Rotation Coach app demo preview" width="480">
 
-## AI assistance
+## Run it
 
-John Murphy chose the intramural basketball idea and requested the features and design changes. ChatGPT Codex generated and tested the Swift implementation.
+Open `RotationCoach.xcodeproj` in Xcode and choose an iPhone simulator. Enter five to ten players, star your starters, and tap **Start**. Use **Save Lineup** if you want to keep the same roster for the next game.
+
+## What I used
+
+- **SwiftUI** for the roster form, scoreboard, and shift totals.
+- **SwiftData** to save the lineup and let you pick up a game where you left off.
+- **Swift arrays** and the remainder operator to work through the roster and loop back to the first player.
+
+I used ChatGPT Codex to generate and test the Swift code.
 
 ## Contact
 
