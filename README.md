@@ -4,11 +4,11 @@ I play intramural basketball at BC, and I wanted an easier way to keep track of 
 
 ## Screenshots
 
-<img src="Showcase/roster.png" alt="Setting the starting lineup with numbered players" width="215"> <img src="Showcase/live-game.png" alt="Live game showing the next substitutions" width="215"> <img src="Showcase/summary.png" alt="Completed shifts for each player" width="215">
+<img src="Showcase/starting-lineup-numbered.png" alt="Starting lineup with Player 1 through Player 6" width="215"> <img src="Showcase/live-game-numbered.png" alt="Live game showing the next substitutions" width="215"> <img src="Showcase/shift-totals-numbered.png" alt="Completed shifts for each numbered player" width="215">
 
 ## Demo
 
-<img src="Showcase/demo-thumbnail.jpg" alt="Rotation Coach app demo preview" width="480">
+<img src="Showcase/demo-thumbnail-numbered.jpg" alt="Rotation Coach demo preview with numbered players" width="480">
 
 ## Run it
 
